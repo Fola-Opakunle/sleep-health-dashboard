@@ -20,8 +20,7 @@ The dashboard is based on a sleep health dataset containing columns such as:
 - **Stress Level**
 - **BMI / Health Categories** (depending on the version of the dataset)
 
-> dataset (`data/sleep_health_sample.csv`) or instructions on how to download the full
-> dataset from its original source.
+> dataset (`sleep health.zip`) 
 
 ## Features
 
@@ -37,14 +36,14 @@ The dashboard is based on a sleep health dataset containing columns such as:
 
 ## Files
 
-- `sleep_health_dashboard.pbix` – Main Power BI report file  
-- `data/sleep_health_sample.csv` – Optional sample dataset  
-- `screenshots/overview.png` – Main dashboard view  
+- `Sleep health and lifestyle Dashboard By Opakunle.pbix` – Main Power BI report file  
+- `sleep health.zip` – sample dataset  
+- `Dashboard Overview` – Main dashboard view  
 
 
 ## How to Use
 
-1. Open `sleep_health_dashboard.pbix` in **Power BI Desktop**.
+1. Open `Sleep health and lifestyle Dashboard By Opakunle.pbix` in **Power BI Desktop**.
 2. If the dataset path has changed, update the data source:
    - Go to **Transform data** → **Data source settings** → **Change Source**.
 3. Refresh the data.
